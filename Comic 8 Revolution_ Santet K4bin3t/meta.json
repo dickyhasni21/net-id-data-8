@@ -1,0 +1,39 @@
+{
+  "title": "Comic 8 Revolution: Santet K4bin3t",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Comic 8 Revolution_ Santet K4bin3t.mp4",
+  "segmentTime": 8,
+  "subtitles": [
+    {
+      "id": "indonesia_cc",
+      "lang": "id",
+      "label": "Indonesia (CC)",
+      "file": "subs/indonesia_cc.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 2678,
+      "default": true
+    },
+    {
+      "id": "indonesia_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesia_forced.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 40,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 1764,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt38623880",
+  "createdAt": "2026-12-19T01:13:09Z",
+  "imdbId": "tt38623880"
+}
